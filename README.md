@@ -30,14 +30,30 @@ The dataset includes customer demographics, account balance, loan information, c
 ## Project Structure
 ```text
 Bank-Marketing-Analytics/
-├── Dataset/
-├── SQL/
+│
+├── 📁 Dataset/
+│   ├── bank_full.csv
+│   └── bank_marketing_customers.csv
+│
+├── 📁 SQL/
 │   ├── database_schema.sql
 │   ├── SQL_analysis.sql
 │   └── SQL_view.sql
-├── PowerBI/
-├── Dashboard_Screenshots/
-└── Documentation/
+│
+├── 📁 PowerBI/
+│   └── Bank_Marketing_Analytics.pbix
+│
+├── 📁 Dashboard_Screenshots/
+│   ├── Campaign_Overview.png
+│   ├── Customer_Analysis.png
+│   ├── Loan_Financial_Analysis.png
+│   └── Campaign_Effectiveness.png
+│
+├── 📁 Documentation/
+│   └── Bank_Marketing_Analytics_Documentation.pdf
+│
+└── 📘 README.md
+    — Project overview and documentation
 ```
 
 ## SQL Analysis
